@@ -1,4 +1,4 @@
-"""Generate synthetic LOBSTER-format days into data/synth/ (stand-in for real data)."""
+"""Generate simulated reference-market days in LOBSTER format into data/synth/."""
 import sys, os, time
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 import numpy as np
