@@ -1,0 +1,40 @@
+AS params {'sigma2': 0.6851069540903754, 'k': 0.9808975494739646, 'A': 1.5860329069135386} gamma* 0.002
+  PPO seed 0 trained in 173s
+  PPO seed 1 trained in 160s
+  PPO seed 2 trained in 169s
+  PPO seed 3 trained in 165s
+  PPO seed 4 trained in 147s
+training total 308s
+evaluated twin
+evaluated replay-pessimistic
+evaluated replay-queue
+evaluated replay-optimistic
+                 agent               venue    n  score_mean  score_se  pnl_mean  pnl_se  sharpe_ep  mean_abs_inv  inv_p95  fills  fill_rate  adverse
+0   Avellaneda-Stoikov                twin  100       13.68      2.32     15.39    2.28       0.67          1.28     6.30  36.47       0.06     0.11
+1       Quote-at-touch                twin  100       -3.15      4.43     10.03    4.08       0.25          3.70    10.88  82.56       0.14     0.03
+2            PPO-seed0                twin  100      -20.83      9.52     11.03    9.26       0.12          6.22    10.91  15.13       0.03     0.04
+3            PPO-seed1                twin  100      -20.35      8.75     22.42    8.51       0.26          7.65    10.98  35.33       0.07     0.06
+4            PPO-seed2                twin  100      -28.58     10.66     23.21   10.61       0.22          8.79    10.97  19.45       0.05    -0.03
+5            PPO-seed3                twin  100        8.01      8.25     38.75    8.29       0.47          5.85    10.94  19.35       0.04     0.06
+6            PPO-seed4                twin  100      -26.22      9.87     15.70    9.65       0.16          7.53    10.89  13.21       0.06     0.06
+7   Avellaneda-Stoikov  replay-pessimistic  100      -48.54     10.68    -41.34   10.23      -0.40          2.49    10.00  22.49       0.04     0.18
+8       Quote-at-touch  replay-pessimistic  100     -118.25     17.14    -94.40   16.33      -0.58          5.17    10.00  35.08       0.07     0.17
+9            PPO-seed0  replay-pessimistic  100      -47.81     15.61    -35.40   14.76      -0.24          3.25    10.00  10.88       0.02     0.14
+10           PPO-seed1  replay-pessimistic  100      -77.58     14.24    -58.78   13.23      -0.44          4.20    10.00  17.47       0.03     0.22
+11           PPO-seed2  replay-pessimistic  100      -53.04     15.18    -27.28   14.34      -0.19          5.41    10.00  16.84       0.03     0.18
+12           PPO-seed3  replay-pessimistic  100      -73.60     15.76    -57.19   14.78      -0.39          3.79    10.00  14.13       0.03     0.19
+13           PPO-seed4  replay-pessimistic  100      -60.09     16.53    -44.28   15.65      -0.28          3.83    10.00  10.88       0.04     0.17
+14  Avellaneda-Stoikov        replay-queue  100      -46.47     10.43    -39.84   10.00      -0.40          2.37    10.00  24.63       0.04     0.18
+15      Quote-at-touch        replay-queue  100     -124.50     17.53    -98.63   16.77      -0.59          5.49    10.00  42.60       0.08     0.15
+16           PPO-seed0        replay-queue  100      -48.39     15.93    -35.24   15.09      -0.23          3.39    10.00  11.26       0.02     0.15
+17           PPO-seed1        replay-queue  100      -82.04     15.52    -59.72   14.59      -0.41          4.79    10.00  20.43       0.04     0.21
+18           PPO-seed2        replay-queue  100      -45.39     17.57    -13.42   16.86      -0.08          6.33    10.00  17.35       0.04     0.10
+19           PPO-seed3        replay-queue  100      -75.58     16.04    -58.01   15.07      -0.38          3.99    10.00  14.38       0.03     0.22
+20           PPO-seed4        replay-queue  100      -63.13     16.75    -45.91   15.85      -0.29          4.06    10.00  11.97       0.04     0.19
+21  Avellaneda-Stoikov   replay-optimistic  100      -27.62     10.47    -18.34   10.08      -0.18          2.91    10.00  47.25       0.08     0.11
+22      Quote-at-touch   replay-optimistic  100     -123.01     17.30    -88.31   16.79      -0.53          6.80    10.00  80.82       0.16     0.07
+23           PPO-seed0   replay-optimistic  100      -63.16     17.66    -39.52   16.82      -0.23          5.11    10.00  19.13       0.04     0.14
+24           PPO-seed1   replay-optimistic  100      -75.77     17.05    -43.57   16.47      -0.26          6.28    10.00  33.43       0.07     0.15
+25           PPO-seed2   replay-optimistic  100      -34.99     20.40      8.32   19.97       0.04          7.87    10.00  27.54       0.06     0.08
+26           PPO-seed3   replay-optimistic  100      -80.58     18.90    -46.08   18.36      -0.25          6.46    10.00  23.35       0.05     0.05
+27           PPO-seed4   replay-optimistic  100      -67.35     19.50    -28.74   19.11      -0.15          7.17    10.00  16.16       0.09     0.09

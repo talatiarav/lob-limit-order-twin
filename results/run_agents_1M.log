@@ -1,0 +1,35 @@
+AS params {'sigma2': 0.6851069540903754, 'k': 0.9808975494739646, 'A': 1.5860329069135386} gamma* 0.002
+  PPO seed 0 trained in 612s
+  PPO seed 1 trained in 583s
+  PPO seed 2 trained in 573s
+  PPO seed 3 trained in 573s
+training total 614s
+evaluated twin
+evaluated replay-pessimistic
+evaluated replay-queue
+evaluated replay-optimistic
+                 agent               venue    n  score_mean  score_se  pnl_mean  pnl_se  sharpe_ep  mean_abs_inv  inv_p95  fills  fill_rate  adverse
+0   Avellaneda-Stoikov                twin  100       13.68      2.32     15.39    2.28       0.67          1.28     6.30  36.47       0.06     0.11
+1       Quote-at-touch                twin  100       -3.15      4.43     10.03    4.08       0.25          3.70    10.88  82.56       0.14     0.03
+2            PPO-seed0                twin  100      -22.03     10.24     14.65   10.01       0.15          6.96    10.96  14.26       0.03     0.01
+3            PPO-seed1                twin  100      -19.84      9.22     16.69    9.06       0.18          6.64    10.93  22.16       0.05     0.02
+4            PPO-seed2                twin  100      -19.65     10.27     25.65   10.23       0.25          7.90    10.96  22.30       0.07     0.04
+5            PPO-seed3                twin  100      -11.15      6.39      6.61    6.22       0.11          3.81    10.96  15.93       0.05     0.05
+6   Avellaneda-Stoikov  replay-pessimistic  100      -48.54     10.68    -41.34   10.23      -0.40          2.49    10.00  22.49       0.04     0.18
+7       Quote-at-touch  replay-pessimistic  100     -118.25     17.14    -94.40   16.33      -0.58          5.17    10.00  35.08       0.07     0.17
+8            PPO-seed0  replay-pessimistic  100      -60.55     16.84    -40.24   16.13      -0.25          4.62    10.00  11.51       0.03     0.22
+9            PPO-seed1  replay-pessimistic  100      -83.05     17.27    -61.16   16.30      -0.38          4.59    10.00  15.79       0.04     0.25
+10           PPO-seed2  replay-pessimistic  100      -81.46     17.88    -55.50   17.15      -0.32          5.27    10.00  15.62       0.04     0.20
+11           PPO-seed3  replay-pessimistic  100      -74.73     14.53    -60.65   13.60      -0.45          3.06    10.00  11.85       0.03     0.20
+12  Avellaneda-Stoikov        replay-queue  100      -46.47     10.43    -39.84   10.00      -0.40          2.37    10.00  24.63       0.04     0.18
+13      Quote-at-touch        replay-queue  100     -124.50     17.53    -98.63   16.77      -0.59          5.49    10.00  42.60       0.08     0.15
+14           PPO-seed0        replay-queue  100      -63.18     17.19    -43.04   16.40      -0.26          4.63    10.00  11.89       0.03     0.19
+15           PPO-seed1        replay-queue  100      -77.96     18.17    -54.22   17.35      -0.31          4.86    10.00  15.99       0.04     0.24
+16           PPO-seed2        replay-queue  100      -96.45     17.96    -66.68   17.35      -0.38          5.87    10.00  17.32       0.05     0.19
+17           PPO-seed3        replay-queue  100      -75.40     14.84    -60.74   13.88      -0.44          3.13    10.00  12.70       0.04     0.16
+18  Avellaneda-Stoikov   replay-optimistic  100      -27.62     10.47    -18.34   10.08      -0.18          2.91    10.00  47.25       0.08     0.11
+19      Quote-at-touch   replay-optimistic  100     -123.01     17.30    -88.31   16.79      -0.53          6.80    10.00  80.82       0.16     0.07
+20           PPO-seed0   replay-optimistic  100      -63.82     19.21    -30.56   18.59      -0.16          6.61    10.00  18.39       0.05     0.11
+21           PPO-seed1   replay-optimistic  100      -92.17     19.27    -53.04   18.88      -0.28          7.18    10.00  24.91       0.07     0.14
+22           PPO-seed2   replay-optimistic  100      -74.93     20.79    -30.68   20.46      -0.15          7.97    10.00  27.35       0.08     0.11
+23           PPO-seed3   replay-optimistic  100      -83.07     16.91    -61.25   16.02      -0.38          4.33    10.00  19.53       0.06     0.20

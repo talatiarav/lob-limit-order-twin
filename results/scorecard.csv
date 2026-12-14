@@ -1,0 +1,27 @@
+group,statistic,metric,value,threshold,passed,real_vs_real,rvr_passed
+distribution,spread (ticks),KS,0.18594379369415248,< 0.1,False,0.003912218158247938,True
+distribution,inter-arrival MktBuy,KS,0.04700096143707411,< 0.1,True,0.011104629342191252,True
+distribution,inter-arrival MktSell,KS,0.05461134230311107,< 0.1,True,0.014487122271506836,True
+distribution,inter-arrival LimBuy,KS,0.03919471208883174,< 0.1,True,0.012904283771996705,True
+distribution,inter-arrival LimSell,KS,0.039174317807522896,< 0.1,True,0.011876251159308016,True
+distribution,inter-arrival BidCancel,KS,0.035846504595163475,< 0.1,True,0.0205113994116074,True
+distribution,inter-arrival AskCancel,KS,0.028787283552524245,< 0.1,True,0.01248405166173705,True
+distribution,mid return 1s,KS,0.04732382628021112,< 0.1,True,0.006258295521190199,True
+distribution,mid return 10s,KS,0.04855713557830371,< 0.1,True,0.019400311887226573,True
+distribution,mid return 60s,KS,0.03174242072519606,< 0.1,True,0.0398269805159633,True
+distribution,kurtosis 1s (sim/real),ratio,0.4157551415031705,"in [0.5, 2.0]",False,2.3616675645162473,False
+distribution,kurtosis 10s (sim/real),ratio,0.477194452823683,"in [0.5, 2.0]",False,1.5941899350361846,True
+distribution,kurtosis 60s (sim/real),ratio,0.36955246676622294,"in [0.5, 2.0]",False,1.1093812321465193,True
+rates,event rate MktBuy,rel.err,0.06837127460684041,< 0.1,True,0.04014076762344664,True
+rates,event rate MktSell,rel.err,0.15028122802906024,< 0.1,False,0.12483399734395745,False
+rates,event rate LimBuy,rel.err,0.12490472988119289,< 0.1,False,0.07426835039477961,True
+rates,event rate LimSell,rel.err,0.10521470144111646,< 0.1,False,0.05103282461773019,True
+rates,event rate BidCancel,rel.err,0.07735697294337106,< 0.1,True,0.08023434246630042,True
+rates,event rate AskCancel,rel.err,0.06437410314847629,< 0.1,True,0.07133732871894415,True
+curve,signed-flow ACF (lags 1-1000),nRMSE,0.8079315667891267,< 0.2,False,0.05996647204189065,True
+curve,"book shape (top 5, both sides)",nRMSE,0.04980617211935008,< 0.2,True,0.12212506053593108,True
+curve,signature plot,nRMSE,0.43017631348564045,< 0.2,False,0.16845618786419717,True
+impact,price impact vs size (shape),Spearman,1.0,> 0.8,True,1.0,True
+impact,price impact vs size (level),nRMSE,0.22989563855893996,< 0.3,True,0.33047165451894384,False
+impact,imbalance vs next move (shape),Spearman,0.9999999999999999,> 0.8,True,0.9999999999999999,True
+impact,imbalance vs next move (level),nRMSE,0.10039417220721975,< 0.3,True,0.1234155694029368,True

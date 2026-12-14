@@ -1,0 +1,14 @@
+{
+  "_note": "Pre-registered BEFORE the first scorecard run. Do not edit after looking at results.",
+  "_written_utc": "2026-12-14T00:20:18.333977Z",
+  "ks_max": 0.1,
+  "curve_nrmse_max": 0.2,
+  "rank_corr_min": 0.8,
+  "impact_nrmse_max": 0.3,
+  "rate_rel_err_max": 0.1,
+  "kurtosis_ratio_range": [
+    0.5,
+    2.0
+  ],
+  "min_bin_count": 30
+}

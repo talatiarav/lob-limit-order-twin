@@ -1,0 +1,6 @@
+data/raw/
+data/synth/
+data/cache/
+__pycache__/
+*.pyc
+.pytest_cache/

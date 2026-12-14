@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+numba
+scikit-learn
+gymnasium
+stable-baselines3
+torch
+matplotlib
+streamlit
+tabulate
+pytest
